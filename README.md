@@ -62,4 +62,4 @@ Escolha o número do local de origem e de destino na lista. Também dá para abr
 
 ## Equipe
 
-Rafael Kevyn • Vitor Hugo • Adalberto Pessa • Heitor Vinicius
+Rafael Kevyn • Vitor Hugo • Adalberto Pessoa • Heitor Vinicius
